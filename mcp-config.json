@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "specifyplus": {
+      "command": "python",
+      "args": ["specifyplus_mcp.py"],
+      "description": "SpecifyPlus commands as MCP prompts for Spec-Driven Development workflows",
+      "cwd": ".",
+      "env": {}
+    }
+  }
+}

@@ -1,13 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
 [project]
-name = "hackathon-2"
+name = "todo-cli"
 version = "0.1.0"
-description = "SpecifyPlus MCP Server - Expose SpecifyPlus commands as MCP prompts"
-readme = "README.md"
-requires-python = ">=3.11"
+description = "Phase I Basic Todo CLI Application"
+requires-python = ">=3.13"
 dependencies = [
-    "mcp>=1.0.0",
-    "pyyaml>=6.0",
-    "pydantic>=2.0"
+    "rich>=13.7.0",
 ]
-[tool.specifyplus.skills]
-mcp_builder = "anthropic.mcp.builder"
+
+[project.scripts]
+todo = "src.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]

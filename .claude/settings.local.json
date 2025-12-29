@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pwsh:*)",
+      "Bash(mkdir:*)",
+      "Bash(powershell.exe -File \".specify\\\\scripts\\\\powershell\\\\check-prerequisites.ps1\" -Json)",
+      "Bash(set:*)"
+    ]
+  }
+}

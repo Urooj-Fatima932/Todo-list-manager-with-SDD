@@ -30,3 +30,7 @@ Thumbs.db
 
 # Logs
 *.log
+
+# UV
+.uv/
+uv.lock
